@@ -1,6 +1,24 @@
-# Django Testing
+# Running Tests
 
 Tests can be run using the command: `python manage.py test` from the root PickUpGames directory.
+
+All tests must be run in a virtual environment with the necessary dependencies installed. To create the virtual environment, use the following commands:
+
+1. `pip install virtualenv`
+2. `python -m virtualenv venv`
+
+To activate the virtual environment (either during setup or for regular use), use one of the following commands:
+
+Windows: `.\venv\Scripts\activate\`
+
+Linux: `source venv/bin/activate`
+
+To install the necessary dependencies, run:
+
+`pip install -r ./requirements.txt`
+
+
+# Writing Tests
 
 Tests should be specified in the file `PickUpGames/pickup/test.py` or in another file that is included imported into that file.
 
