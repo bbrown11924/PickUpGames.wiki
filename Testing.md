@@ -4,7 +4,7 @@ Tests can be run using the command: `python manage.py test` from the root PickUp
 
 All tests must be run in a virtual environment with the necessary dependencies installed. To create the virtual environment, use the following commands:
 
-1. `pip install virtualenv`
+1. `pip install virtualenv` (or `python3 -m pip install --user virtualenv`)
 2. `python -m virtualenv venv`
 
 To activate the virtual environment (either during setup or for regular use), use one of the following commands:
