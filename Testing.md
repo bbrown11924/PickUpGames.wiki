@@ -1,8 +1,8 @@
 # Running Tests
 
-Tests can be run using the command: `python manage.py test` from the root PickUpGames directory.
+Automated tests can be run using the command: `python manage.py test` from the root PickUpGames directory. To test the app manually, the command `python manage.py runserver` should be used instead. This will provide a localhost url for where the site can be accessed.
 
-All tests must be run in a virtual environment with the necessary dependencies installed. To create the virtual environment, use the following commands:
+All tests (manual or automated) must be run in a virtual environment with the necessary dependencies installed. To create the virtual environment, use the following commands:
 
 1. `pip install virtualenv` (or `python3 -m pip install --user virtualenv`)
 2. `python -m virtualenv venv`
@@ -31,4 +31,4 @@ All properly defined tests will be run as a part of the `python manage.py test` 
 
 In to automated testing that is manually triggered (see above), automated testing is also performed through GitHub using GitHub actions. There is a script to perform continuous integeration (CI) testing located at `.github/workflows/django.yml`. This script specifies when and how CI testing should be performed.
 
-CI testing is currently configured to occur whenever a push or pull request are performed. Upon either, the automated tests will be run through GitHub, and the result of the tests will be saved. For a push, a green checkmark will appear on the screen for the commit pushed. The results of all triggered tests are displayed under the "Actions" tab on the GitHub website. Through this interface, the more detailed test results can be viewed by clicking on the appropriate run then selecting one of the jobs and expanding the "Run Tests" step. This will display the same output that would have been displayed had the automated test suite been triggered from the terminal.
+CI testing is currently configured to occur whenever a push or pull request are performed. Upon either, the automated tests will be run through GitHub, and the result of the tests will be saved. For a push, a green checkmark will appear on the screen for the commit pushed. The results of all triggered tests are displayed under the "Actions" tab on the GitHub website. Through this interface, the more detailed test results can be viewed by clicking on the appropriate run then selecting one of the jobs and expanding the "Run Tests" step. This will display the same output that would have been displayed had the automated test suite been triggered from the terminal. For pull requests, the results of the automated CI tests will be displayed under the "Checks" tab.
