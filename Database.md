@@ -1,6 +1,6 @@
 SQLite in django
 
-# ### Schema:
+#Schema:
  
 ### User:
 * Email (PK)
@@ -24,25 +24,25 @@ SQLite in django
 * Time
 * Skill Level
 
-Plays:
+### Plays:
 * Email (PK) (FK – User)
 * Court ID (PK) (FK – Game)
 
-Court:
+### Court:
 * Court ID (PK)
 * Park ID (FK -- Park)
 * Court Number (if available)
 
-Game_Court:
+### Game_Court:
 * Game ID (FK – Game)
 * Court ID (FK – Court)
 
-Park:
+### Park:
 * Park ID
 * Name
 * Address
 * Hours
 
-Located:
+### Located:
 * Court ID (FK – Court)
 * Park ID (FK – Park)
