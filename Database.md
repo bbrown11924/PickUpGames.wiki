@@ -1,6 +1,6 @@
 SQLite in django
 
-#Schema:
+# Schema:
  
 ### User:
 * Email (PK)
