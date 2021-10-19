@@ -8,7 +8,7 @@ SQLite in django
 * Username
 * Password (Hashed)
 * Phone number
-* Address OR area
+* {Address OR area}
 * Height
 * Weight
 * Gender
@@ -40,7 +40,7 @@ SQLite in django
 ### Park:
 * Park ID
 * Name
-* Address
+* {Address}
 * Hours
 
 ### Located:
