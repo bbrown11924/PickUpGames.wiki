@@ -3,9 +3,6 @@ There are a few services available for choosing a Maps API. Features of Mapping 
 
 ### Mapbox: 
 
-[Note: This service doesn't have a single API but a variety of APIs depending on the 
-feature being used]
-
 Pros:
 * Has a dynamic mapping option
 * The look of the map can be customized extensively
