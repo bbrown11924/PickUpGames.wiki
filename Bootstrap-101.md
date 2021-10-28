@@ -2,7 +2,7 @@
 
 Bootstrap is an open source framework that takes user interfaces to the next level. The library offers a plethora of JS, CSS and html starter content that can be easily implemented. 
 
-The link below holds quick-start documentation and relevant content. The starter template is a good place to start 
+The link below holds quick-start documentation and relevant content. The 'starter template' code is a good place to start 
 
 https://getbootstrap.com/docs/5.1/getting-started/introduction/
 
