@@ -11,6 +11,9 @@
 2. Include    {% include 'pickup/navbar.html' %} before block content
 
 3. Footer after body    
-<footer>
+      <footer>
         <p>Copyright PickUpGames</p>
     </footer>
+
+
+4. All tables must use    <table class = "Table">
